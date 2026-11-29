@@ -113,3 +113,10 @@ ROT13:means each letter moves 13 places.
 -P:the port number (the "door" of the server)
 -ssh:lets you log in to another computer.
 -i: it means identity it tells ssh to use my key file instead of a password.
+
+## Bandit Level 14 - Talking to a port
+-nc:it means netcat and this command lets you talk to port.
+-localhost:this means the Bandit server the same computer.
+-30000:this is like address a door number.
+-I sent the Level 14 password to the port and it gave me the next password.
+-no mistake to day.
