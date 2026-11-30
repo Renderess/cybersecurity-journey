@@ -120,3 +120,10 @@ ROT13:means each letter moves 13 places.
 -30000:this is like address a door number.
 -I sent the Level 14 password to the port and it gave me the next password.
 -no mistake to day.
+
+## Bandit Level 15 - Encrypted connection
+-openssl:this tool is used for encrypted locked connections.
+-s_client:we act as the client, the one who knocks.
+-localhost 30001:this means the same computer and an address is the door number.
+-Difference from Level 14: nc is open but openssl is locked.
+-What was confusing: the word "closed" means the server ended the connection after it gave you the answer.
